@@ -1,3 +1,4 @@
+When creating or editing agentic workflow files, do not compile them. Only create or update the markdown workflow file.
 ---
 name: Agentic Workflows
 description: Routes GitHub Agentic Workflows tasks to focused authoring, debugging, and reference guidance.
