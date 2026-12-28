@@ -15,6 +15,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit:
   web-fetch:
@@ -30,10 +31,12 @@ safe-outputs:
 
 1. Read `notes/mona-notes.md` and `site/content/github-info.md`.
 2. Web fetch the GitHub Blog at https://github.blog/latest/ and the GitHub
-   Changelog at https://github.blog/changelog/.
+   Changelog at https://github.blog/changelog/. Also web fetch Awesome Copilot
+   workflows at https://awesome-copilot.github.com/workflows/.
 3. Update `site/content/github-info.md` with short, practical, relevant
    information for developers. Follow Mona's notes and link to the original
-   sources for changes drawn from the GitHub Blog or GitHub Changelog.
+   sources for changes drawn from the GitHub Blog, GitHub Changelog, or Awesome
+   Copilot workflows.
 4. Use the `create-pull-request` safe output to open a pull request for Mona to
    review. Summarize the changes and their sources in the pull request. Never
    write directly to `main`.
